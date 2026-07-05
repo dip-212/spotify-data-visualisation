@@ -84,11 +84,10 @@ A detailed data dictionary (**Spotify Analysis Data Terminologies**) defines the
 
 ### Power Bi
  1. Clone this repository  
-   ```bash  git clone [https://github.com/AmeeJoshi-MCA/Social-Media-Ad-Performance.git](https://github.com/AmeeJoshi-MCA/Spotify-User-Behavior-Analytics-PowerBI)```
  
  2. Place Data Files: Ensure the required .csv files are placed in the same folder as the .pbix file.
 
- 3. Open the [file](https://github.com/AmeeJoshi-MCA/Social-Media-Ad-Performance/blob/main/PowerBi/SocialMediaAdPerformance.pbit) in Power BI Desktop.
+ 3. Open the file in Power BI Desktop.
 
  4. Refresh Data:  If the data doesn't load immediately, go to the Home tab and click Refresh to load the data from the CSV file.
                    (The Power Query steps assume the CSV  files are in the same directory as the PBIX file).
